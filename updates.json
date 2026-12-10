@@ -53,6 +53,9 @@
   "26.3": {
     "26.2-v3.0.2": "Enhance scroll event handling."
   },
+  "26.4": {
+    "26.4-v3.0.2": "Supports MC 26.4"
+  },
   "promos": {
     "1.20.1-latest": "1.20.1-v3.0.2",
     "1.20.1-recommended": "1.20.1-v3.0.2",
@@ -77,6 +80,8 @@
     "26.2-latest": "26.2-v3.0.2",
     "26.2-recommended": "26.2-v3.0.2",
     "26.3-latest": "26.2-v3.0.2",
-    "26.3-recommended": "26.2-v3.0.2"
+    "26.3-recommended": "26.2-v3.0.2",
+    "26.4-latest": "26.4-v3.0.2",
+    "26.4-recommended": "26.4-v3.0.2"
   }
 }
